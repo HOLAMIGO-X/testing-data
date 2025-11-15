@@ -2,7 +2,38 @@
 // ActiveFlex E-commerce JavaScript
 // ===================================
 
+// Array of your local images
+const localImages = [
+    'images/hero-bg.jpg',
+    'images/ontrack-jacket-main.jpg',
+    'images/shorts-category.jpg',
+    'images/stringers-category.jpg',
+    'images/tshirts-category.jpg'
+];
+
+// Function to get random image
+function getRandomImage() {
+    return localImages[Math.floor(Math.random() * localImages.length)];
+}
+
+// Replace all placeholder images with random local images
 document.addEventListener('DOMContentLoaded', function() {
+    // Replace all img tags with placeholder URLs
+    const allImages = document.querySelectorAll('img[src*="placehold.co"]');
+    allImages.forEach(img => {
+        const randomImage = getRandomImage();
+        img.src = randomImage;
+        img.onerror = function() {
+            this.src = localImages[0]; // Fallback to first image if error
+        };
+    });
+    
+    // Replace background images in CSS (excluding hero section)
+    const standoutBanner = document.querySelector('.standout-banner');
+    
+    if (standoutBanner) {
+        standoutBanner.style.backgroundImage = `url('${getRandomImage()}')`;
+    }
 
     // ===================================
     // Mobile Menu Toggle
