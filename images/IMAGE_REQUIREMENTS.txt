@@ -1,0 +1,91 @@
+ACTIVEFLEX - IMAGE REQUIREMENTS
+================================
+
+This file lists all the images required for the ActiveFlex e-commerce website.
+Replace these placeholder references with actual images for a fully functional site.
+
+HERO & BANNER IMAGES:
+=====================
+1. hero-bg.jpg
+   - Dimensions: 1920x600px (recommended)
+   - Description: Main hero section background featuring gym/activewear model
+   - Format: JPG
+   - Notes: Should have good contrast for white text overlay
+
+2. standout-banner.jpg
+   - Dimensions: 1920x500px (recommended)
+   - Description: "Made to Stand Out" promotional banner
+   - Format: JPG
+   - Notes: High-impact lifestyle image
+
+3. shark-tank-feature.jpg
+   - Dimensions: 1000x600px (recommended)
+   - Description: Shark Tank India feature/logo image
+   - Format: JPG
+
+CATEGORY IMAGES:
+================
+4. tshirts-category.jpg (600x800px)
+5. stringers-category.jpg (600x800px)
+6. shorts-category.jpg (600x800px)
+
+FEATURED PRODUCT - ONTRACK JACKET:
+==================================
+7. ontrack-jacket-main.jpg (800x1067px) - Front view
+8. ontrack-jacket-side.jpg (800x1067px) - Side view
+9. ontrack-jacket-back.jpg (800x1067px) - Back view
+10. ontrack-jacket-detail.jpg (800x1067px) - Detail/close-up view
+
+SHOP MEN'S SECTION:
+===================
+11. christ-loose-tracks.jpg (600x800px)
+12. polish-pullover.jpg (600x800px)
+13. raven-oversized.jpg (600x800px)
+14. alpha-shorts.jpg (600x800px)
+
+ALL TIME BEST SECTION:
+======================
+15. beast-mode-tee.jpg (600x800px)
+16. compression-top.jpg (600x800px)
+17. stringer-white.jpg (600x800px)
+18. joggers-black.jpg (600x800px)
+
+SWEATSHIRTS & PULLOVERS SECTION:
+=================================
+19. hoodie-grey.jpg (600x800px)
+20. zip-hoodie.jpg (600x800px)
+21. crewneck-navy.jpg (600x800px)
+22. quarter-zip.jpg (600x800px)
+
+INFLUENCER SECTION:
+===================
+23. influencer-purav.jpg (600x800px)
+24. influencer-rannvijay.jpg (600x800px)
+25. influencer-athlete1.jpg (600x800px)
+26. influencer-athlete2.jpg (600x800px)
+
+TOTAL: 26 images required
+
+NOTES:
+------
+- All product images should have a consistent white or light grey background
+- Maintain 3:4 aspect ratio for product and influencer images
+- Use high-resolution images (at least 72 DPI for web)
+- Optimize images for web (compress without losing quality)
+- Recommended file formats: JPG for photos, PNG for images with transparency
+
+PLACEHOLDER ALTERNATIVES:
+-------------------------
+For testing purposes, you can use:
+- https://via.placeholder.com/600x800 (for product images)
+- https://via.placeholder.com/1920x600 (for hero banner)
+- https://picsum.photos/ (for random lifestyle images)
+- Unsplash.com (for high-quality free stock photos)
+- Pexels.com (for free activewear/fitness photos)
+
+TO USE PLACEHOLDER IMAGES:
+--------------------------
+You can temporarily replace image sources in index.html with placeholder URLs like:
+<img src="https://via.placeholder.com/600x800/000000/FFFFFF?text=Product+Image" alt="Product">
+
+This will display a black background with white text showing "Product Image" until real images are available.
